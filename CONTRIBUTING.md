@@ -116,5 +116,6 @@ Após o merge, a branch utilizada poderá ser excluída.
 - Evite modificar arquivos que não fazem parte da sua contribuição.
 - Revise suas alterações antes de abrir um Pull Request.
 - Respeite as contribuições dos demais integrantes.
+- Por favor, **NÃO** adicione receitas ilegais. Desde já, agradecemos.
 
 [Voltar ao README](README.md)
