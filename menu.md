@@ -38,6 +38,7 @@ Aqui reunimos pratos deliciosos criados pela equipe Os Tux.
 - [Canjica do Igor](sobremesas/canjica-do-igor.md)
 - [Sorbet Arco-Íris](sobremesas/sorbet-arco-iris.md)
 - [Bolo de Fubá Simples](sobremesas/bolo-de-fuba.md)
+- [Bolo de Chocolate](sobremesas/bolo-de-chocolate.md)
 
 ### Sopas
 
