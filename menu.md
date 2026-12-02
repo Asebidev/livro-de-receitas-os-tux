@@ -28,7 +28,6 @@ Aqui reunimos pratos deliciosos criados pela equipe Os Tux.
 ### Saladas
 
 - [Salada Tropical](saladas/salada-tropical.md)
-- [Salada Temperada](saladas/salada-temperada.md)
 - [Salada Sunomono](saladas/salada-sunomono.md)
 - [Salada Presunto Parmesão](saladas/salada-presunto-parmesao.md)
 
