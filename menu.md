@@ -41,6 +41,7 @@ Aqui reunimos pratos deliciosos criados pela equipe Os Tux.
 - [Sorbet Arco-Íris](sobremesas/sorbet-arco-iris.md)
 - [Bolo de Fubá Simples](sobremesas/bolo-de-fuba.md)
 - [Bolo de Chocolate](sobremesas/bolo-de-chocolate.md)
+- [Bolo de Cenoura](sobremesas/bolo-de-cenoura.md)
 
 ### Sopas
 
