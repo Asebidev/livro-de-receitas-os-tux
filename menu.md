@@ -41,6 +41,7 @@ Aqui reunimos pratos deliciosos criados pela equipe Os Tux.
 - [Bolo de Fubá Simples](sobremesas/bolo-de-fuba.md)
 - [Bolo de Chocolate](sobremesas/bolo-de-chocolate.md)
 - [Bolo de Cenoura](sobremesas/bolo-de-cenoura.md)
+- [Vitamína de Ovo com Banana](sobremesas/vitamina-ovo-com-banana.md)
 
 ### Sopas
 
