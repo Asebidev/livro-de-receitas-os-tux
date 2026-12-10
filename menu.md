@@ -26,7 +26,7 @@ Aqui reunimos pratos deliciosos criados pela equipe Os Tux.
 - [Pão com pão](massas/pao-com-pao.md)
 
 ### Saladas
-
+- [Lámen](massas/lamen.md)
 - [Salada Tropical](saladas/salada-tropical.md)
 - [Salada Sunomono](saladas/salada-sunomono.md)
 - [Salada Presunto Parmesão](saladas/salada-presunto-parmesao.md)
