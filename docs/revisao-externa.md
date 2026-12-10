@@ -81,6 +81,25 @@ Registro das Pull Requests externas recebidas e revisadas neste repositório.
 
 ---
 
+## PR #75: Bife Wellington
+- **Link do PR:** https://github.com/Asebidev/livro-de-receitas-os-tux/pull/75
+- **Autor / equipe de origem:** @kellviny / Commit Quente
+- **Issue vinculada:** #74
+
+### Checklist de conformidade
+- [x] Receita no padrão Markdown do livro (Ingredientes, Modo de Preparo e links de retorno)
+- [x] Links da receita e do menu.md testados
+- [x] Commits semânticos (feat:, docs:)
+- [x] Receita incluída no menu.md
+- [x] Inclusão na página da categoria
+
+### Resumo das revisões
+- **Ajustes solicitados:** Nenhum ajuste necessário.
+- **Aprovações:** @ArthurV1nicius, @Asebidev, @aruansix e @vit0rr05
+- **Merge realizado por:** @vit0rr05 em 10/12/2026
+
+---
+
 ## Observações gerais
 As PRs externas listadas acima foram abertas antes de os templates de PR e issue
 (.github/) entrarem na main deste repositório (PR #70). Por isso, as descrições
