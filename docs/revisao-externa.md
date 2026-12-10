@@ -100,6 +100,25 @@ Registro das Pull Requests externas recebidas e revisadas neste repositório.
 
 ---
 
+## PR #82: Salada de Grão-de-Bico
+- **Link do PR:** https://github.com/Asebidev/livro-de-receitas-os-tux/pull/82
+- **Autor / equipe de origem:** @Felipe-Silva7 / <equipe>
+- **Issue vinculada:** #81
+
+### Checklist de conformidade
+- [x] Receita no padrão Markdown do livro (Ingredientes, Modo de Preparo e links de retorno)
+- [x] Links da receita e do menu.md testados
+- [x] Commits semânticos (feat:, docs:)
+- [x] Receita incluída no menu.md
+- [x] Inclusão na página da categoria
+
+### Resumo das revisões
+- **Ajustes solicitados:** Informar o número da issue no campo `Closes` e marcar o checklist do DoD.
+- **Aprovações:** @ArthurV1nicius, @vit0rr05 e @Asebidev
+- **Merge realizado por:** @Asebidev em 10/12/2026
+
+---
+
 ## Observações gerais
 As PRs externas listadas acima foram abertas antes de os templates de PR e issue
 (.github/) entrarem na main deste repositório (PR #70). Por isso, as descrições
