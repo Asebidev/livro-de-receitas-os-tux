@@ -75,9 +75,9 @@ Registro das Pull Requests externas recebidas e revisadas neste repositório.
 
 ### Resumo das revisões
 - **Ajustes solicitados:** Criar uma Issue vinculada à contribuição, conforme o fluxo DoR. Adequar a descrição do PR ao template DoD, incluindo a seção Issue Relacionada, e corrigir a divergência entre a categoria informada (sobremesas) e o diretório usado (bebidas).
-- **Situação dos ajustes:** Sem retorno do autor até 10/12/2026.
-- **Aprovações:** Pendente. A aprovação anterior de @vit0rr05 foi descartada por estar obsoleta.
-- **Merge:** Não realizado.
+- **Situação dos ajustes:** Corrigidos pelo autor.
+- **Aprovações:** @IgorSousa-A2, @Asebidev e @vit0rr05
+- **Merge realizado por:** @vit0rr05 em 10/12/2026
 
 ---
 
@@ -97,6 +97,25 @@ Registro das Pull Requests externas recebidas e revisadas neste repositório.
 - **Ajustes solicitados:** Nenhum ajuste necessário.
 - **Aprovações:** @ArthurV1nicius, @Asebidev, @aruansix e @vit0rr05
 - **Merge realizado por:** @vit0rr05 em 10/12/2026
+
+---
+
+## PR #82: Salada de Grão-de-Bico
+- **Link do PR:** https://github.com/Asebidev/livro-de-receitas-os-tux/pull/82
+- **Autor / equipe de origem:** @Felipe-Silva7 / <equipe>
+- **Issue vinculada:** #81
+
+### Checklist de conformidade
+- [x] Receita no padrão Markdown do livro (Ingredientes, Modo de Preparo e links de retorno)
+- [x] Links da receita e do menu.md testados
+- [x] Commits semânticos (feat:, docs:)
+- [x] Receita incluída no menu.md
+- [x] Inclusão na página da categoria
+
+### Resumo das revisões
+- **Ajustes solicitados:** Informar o número da issue no campo `Closes` e marcar o checklist do DoD.
+- **Aprovações:** @ArthurV1nicius, @vit0rr05 e @Asebidev
+- **Merge realizado por:** @Asebidev em 10/12/2026
 
 ---
 
