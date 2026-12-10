@@ -47,3 +47,4 @@ Aqui reunimos pratos deliciosos criados pela equipe Os Tux.
 
 - [Sopa Cremosa de Coração](sopas/sopa-cremosa-de-coracao.md)
 - [Sopa de Macaco](sopas/sopa-de-macaco.md)
+- [ Sopa de Morcego ](sopas/sopa-de-morcego.md)
