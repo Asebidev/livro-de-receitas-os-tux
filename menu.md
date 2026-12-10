@@ -27,7 +27,7 @@ Aqui reunimos pratos deliciosos criados pela equipe Os Tux.
 - [Macarrão Alho e Óleo](massas/macarrao-alho-e-oleo.md)
 
 ### Saladas
-
+- [Lámen](massas/lamen.md)
 - [Salada Tropical](saladas/salada-tropical.md)
 - [Salada Sunomono](saladas/salada-sunomono.md)
 - [Salada Presunto Parmesão](saladas/salada-presunto-parmesao.md)
