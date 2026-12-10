@@ -32,6 +32,7 @@ Aqui reunimos pratos deliciosos criados pela equipe Os Tux.
 - [Salada Tropical](saladas/salada-tropical.md)
 - [Salada Sunomono](saladas/salada-sunomono.md)
 - [Salada Presunto Parmesão](saladas/salada-presunto-parmesao.md)
+- [Salada de Grão-de-Bico](saladas/salada-de-grao-de-bico.md)
 
 ### Sobremesas
 
