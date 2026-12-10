@@ -19,6 +19,7 @@ Aqui reunimos pratos deliciosos criados pela equipe Os Tux.
 - [Bife Acebolado](carnes/bife-acebolado.md)
 - [Strogonoff de Frango](carnes/strogonoff-de-frango.md)
 - [Carne de Cnidário](carnes/carne-de-cnidario.md)
+- [Bife Wellington](carnes/bife-wellington.md)
 
 ### Massas
 
