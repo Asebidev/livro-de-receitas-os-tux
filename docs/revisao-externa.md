@@ -75,9 +75,9 @@ Registro das Pull Requests externas recebidas e revisadas neste repositório.
 
 ### Resumo das revisões
 - **Ajustes solicitados:** Criar uma Issue vinculada à contribuição, conforme o fluxo DoR. Adequar a descrição do PR ao template DoD, incluindo a seção Issue Relacionada, e corrigir a divergência entre a categoria informada (sobremesas) e o diretório usado (bebidas).
-- **Situação dos ajustes:** Sem retorno do autor até 10/12/2026.
-- **Aprovações:** Pendente. A aprovação anterior de @vit0rr05 foi descartada por estar obsoleta.
-- **Merge:** Não realizado.
+- **Situação dos ajustes:** Corrigidos pelo autor.
+- **Aprovações:** @IgorSousa-A2, @Asebidev e @vit0rr05
+- **Merge realizado por:** @vit0rr05 em 10/12/2026
 
 ---
 
