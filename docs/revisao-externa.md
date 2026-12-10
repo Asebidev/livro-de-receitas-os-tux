@@ -106,3 +106,5 @@ As PRs externas listadas acima foram abertas antes de os templates de PR e issue
 não vieram com o checklist automático, e a conformidade com o DoD foi verificada
 manualmente pelos revisores. As issues de receita também foram vinculadas ao épico
 #71 depois da abertura das PRs.
+
+A PR #75 (Bife Wellington, de @kellviny) foi aberta depois da entrada dos templates na main. Por isso, a descrição já veio com o checklist automático do DoD.
