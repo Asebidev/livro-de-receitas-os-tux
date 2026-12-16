@@ -26,9 +26,9 @@ Aqui reunimos pratos deliciosos criados pela equipe Os Tux.
 - [Quiche Rústica de Batata e Queijo](massas/quiche-rustica-de-batata-e-queijo.md)
 - [Pão com pão](massas/pao-com-pao.md)
 - [Macarrão Alho e Óleo](massas/macarrao-alho-e-oleo.md)
+- [Lámen](massas/lamen.md)
 
 ### Saladas
-- [Lámen](massas/lamen.md)
 - [Salada Tropical](saladas/salada-tropical.md)
 - [Salada Sunomono](saladas/salada-sunomono.md)
 - [Salada Presunto Parmesão](saladas/salada-presunto-parmesao.md)
